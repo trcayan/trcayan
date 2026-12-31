@@ -22,6 +22,7 @@
  }
  function printQuote(){window.dispatchEvent(new Event('beforeprint'));document.body.classList.add('quote-printing');try{window.print()}finally{document.body.classList.remove('quote-printing')}}
  function payload(){const p=new URLSearchParams({'form-name':'yapiguc-iletisim-20261021',source:quote?'İşveren rehberi — gönder ve yazdır':'İletişim talebi',request_ack:'Ziyaretçi geri dönüş talep etti',website:form.querySelector('[name="website"]').value});for(const [name,id] of Object.entries(map))p.set(name,get(id));
+  p.set('email',quote?'':get('lead-email'));
   p.set('service',quote?'Güçlendirme teklif kapsamı görüşmesi':get('hizmet'));
   p.set('project_status',quote?'':get('projectStage'));p.set('construction_period',quote?'':get('binaYas'));p.set('floors',quote?'':get('kat'));p.set('message',quote?'':get('not'));return p;
  }
