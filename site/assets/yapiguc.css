@@ -386,3 +386,15 @@ body.yg-site .iller-grid .il-kart { min-height:58px; display:flex; align-items:c
 @media(max-width:600px){body.yg-site #reference-page-links{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px;}body.yg-site #reference-page-links a{font-size:13px;line-height:1.4;padding:10px 12px;min-height:44px;display:flex;align-items:center;}}
 
 body.yg-site .yg-header .yg-brand{display:flex!important;flex-direction:column!important;justify-content:center;align-items:center;gap:1px!important;width:180px;flex-shrink:0;}body.yg-site .yg-header .growth-brand-logo{width:180px!important;height:44px!important;}body.yg-site .yg-header .scope-brand-subtitle{width:100%;text-align:center;}@media(max-width:900px){body.yg-site .yg-header .yg-brand{width:154px!important;}body.yg-site .yg-header .growth-brand-logo{width:154px!important;height:37px!important;}}
+
+/* Older article pages style every nav element; keep that out of the shared header. */
+@media(min-width:901px){.yg-header .yg-navigation{padding:0;background:none}.yg-header .yg-navigation a{margin-right:0}.yg-header-main>.yg-button{flex-shrink:0;white-space:nowrap}}
+/* Grouped service menu (markup written by tools/prepare-navigation.mjs). */
+.yg-mega-grouped p{margin:0;padding:10px 12px 6px;color:var(--yg-gold);font-size:11px;font-weight:700;letter-spacing:.04em}
+.yg-mega-top a{color:#fff;font-weight:700}
+@media(min-width:901px){
+.yg-mega-grouped{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:14px;width:min(820px,calc(100vw - 48px));left:auto;right:24px;top:100%}
+.yg-mega:has(.yg-mega-grouped){position:static}
+.yg-mega-top{grid-column:1/-1;display:flex;gap:8px;border-bottom:1px solid #ffffff20;margin-bottom:8px}
+.yg-mega-grouped a{padding:9px 12px}
+}

@@ -83,3 +83,9 @@ body.yg-site #yg-main .yg-reading-table:focus-visible,body.yg-site #yg-main .yg-
  body.yg-site #yg-main.bl17 .bl17-topics{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-bottom:10px;scrollbar-width:thin}
  body.yg-site #yg-main.bl17 .bl17-topics button{flex:0 0 auto;min-height:44px;padding:10px 14px;font-size:13px}
 }
+
+/* Keep contact text readable, and stop legacy page-level nav rules from tinting shared navigation. */
+body.yg-site #yg-main.yg-reading-page :is(.cta-box,.price-box) :is(h2,h3){color:#f0f1ed!important}
+body.yg-site #yg-main.yg-reading-page .growth-cta p{color:#243546}
+body.yg-site :is(.yg-reading-path,.yg-connect,.yg-footer-links){background:none}
+body.yg-site :is(.yg-reading-path,.yg-connect){padding:0}
