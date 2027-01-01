@@ -490,7 +490,7 @@ force = true
 
 [[redirects]]
 from = "/blog/kolon-guclendirme-fiyatlari-detayli-2026"
-to = "/blog/kolon-guclendirme-fiyatlari-2026"
+to = "/blog/kolon-guclendirme-maliyeti-2026"
 status = 301
 force = true
 
@@ -502,7 +502,7 @@ force = true
 
 [[redirects]]
 from = "/blog/kolon-guclendirme-fiyatlari-detayli-2026.html"
-to = "/blog/kolon-guclendirme-fiyatlari-2026"
+to = "/blog/kolon-guclendirme-maliyeti-2026"
 status = 301
 force = true
 
@@ -538,7 +538,7 @@ force = true
 
 [[redirects]]
 from = "/blog/beton-kesme-kapı-pencere-acma"
-to = "/blog/beton-kesme-hizmetleri"
+to = "/blog/karot-numunesi-alma"
 status = 301
 force = true
 
@@ -550,7 +550,7 @@ force = true
 
 [[redirects]]
 from = "/blog/beton-kesme-kap%C4%B1-pencere-acma"
-to = "/blog/beton-kesme-hizmetleri"
+to = "/blog/karot-numunesi-alma"
 status = 301
 force = true
 
@@ -562,7 +562,7 @@ force = true
 
 [[redirects]]
 from = "/blog/beton-kesme-kapı-pencere-acma.html"
-to = "/blog/beton-kesme-hizmetleri"
+to = "/blog/karot-numunesi-alma"
 status = 301
 force = true
 
@@ -574,7 +574,7 @@ force = true
 
 [[redirects]]
 from = "/blog/beton-kesme-kap%C4%B1-pencere-acma.html"
-to = "/blog/beton-kesme-hizmetleri"
+to = "/blog/karot-numunesi-alma"
 status = 301
 force = true
 
@@ -3028,5 +3028,101 @@ force = true
 [[redirects]]
 from = "/blog/karbon-fiber-kac-gun-surer.html"
 to = "/blog/karbon-fiber-guclendirme-kac-gun-surer"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/bina-guclendirme-maliyeti-2026"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/bina-guclendirme-maliyeti-2026.html"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-maliyeti-2026"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-maliyeti-2026.html"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-projesi-maliyeti"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-projesi-maliyeti.html"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-kac-para-tutar-2026"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-kac-para-tutar-2026.html"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-maliyeti-etkileyen-faktorler"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/guclendirme-maliyeti-etkileyen-faktorler.html"
+to = "/blog/guclendirme-fiyatlari-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/kolon-guclendirme-fiyatlari-2026"
+to = "/blog/kolon-guclendirme-maliyeti-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/kolon-guclendirme-fiyatlari-2026.html"
+to = "/blog/kolon-guclendirme-maliyeti-2026"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/kolon-mantolamasi-nedir"
+to = "/blog/kolon-mantolama-nedir-nasil-yapilir"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/kolon-mantolamasi-nedir.html"
+to = "/blog/kolon-mantolama-nedir-nasil-yapilir"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/kolon-guclendirme-nasil-yapilir"
+to = "/blog/kolon-guclendirme"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog/kolon-guclendirme-nasil-yapilir.html"
+to = "/blog/kolon-guclendirme"
 status = 301
 force = true

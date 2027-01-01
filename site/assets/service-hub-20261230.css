@@ -1,0 +1,24 @@
+/* Service hub and service page components. */
+.svc-table{overflow-x:auto;margin:20px 0;border:1px solid #d0d5dc;border-radius:10px}
+.svc-table table{width:100%;min-width:600px;border-collapse:collapse;font-size:15px;line-height:1.6}
+.svc-table caption{padding:12px 14px;text-align:left;font-weight:700;color:#172235;background:#f4f5f7}
+.svc-table th,.svc-table td{padding:12px 14px;text-align:left;vertical-align:top;border-top:1px solid #d0d5dc;color:#263342}
+.svc-table thead th{background:#172235;color:#fff}
+.svc-table tbody th{font-weight:700}
+.svc-note{margin:28px 0;padding:18px 20px;border-left:4px solid #bc272d;background:#f8f3e8;color:#263342}
+.svc-note p{margin:8px 0 0;color:inherit}
+.svc-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.svc-card{position:relative;padding:20px;border:1px solid #d0d5dc;border-radius:10px;background:#fff}
+.svc-card h3{margin:0 0 8px;font-size:19px;line-height:1.35}
+.svc-card h3 a{color:#172235;text-decoration:none}
+.svc-card h3 a::after{content:"";position:absolute;inset:0;border-radius:10px}
+.svc-card:hover,.svc-card:focus-within{border-color:#bc272d}
+.svc-card:hover h3 a{text-decoration:underline}
+.svc-card p{margin:0}
+.svc-more{columns:2;gap:28px;padding-left:20px}
+.svc-more li{break-inside:avoid;padding:5px 0}
+@media(max-width:650px){.svc-cards{grid-template-columns:1fr}.svc-more{columns:1}}
+.yg-service-page .svc-table table{display:table;width:100%;margin:0}
+.yg-service-page .service-links+p,.yg-service-page .svc-table+p{margin-top:18px}
+.yg-service-page .growth-cta.yg-page-contact>p{color:#263342}
+.yg-service-page .svc-table tbody th{min-width:150px;overflow-wrap:normal;word-break:normal;hyphens:none}
