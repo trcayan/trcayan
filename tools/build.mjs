@@ -13,6 +13,29 @@ await fs.rm(output, { recursive: true, force: true });
 await fs.cp(source, output, { recursive: true });
 await prepareReading(output);
 await prepareNavigation(output);
+await prepareTracking(output);
+
+async function prepareTracking(root) {
+  const metrics = '/assets/contact-metrics-39a5a7e808.js';
+  const inbound = '/assets/contact-inbound-20261021.js';
+  const version = '?v=20270101-leads';
+  async function walk(dir) {
+    for (const entry of await fs.readdir(dir, {withFileTypes:true})) {
+      const file = path.join(dir, entry.name);
+      if (entry.isDirectory()) { await walk(file); continue; }
+      if (!entry.name.endsWith('.html')) continue;
+      const original = await fs.readFile(file, 'utf8');
+      let html = original;
+      if (html.includes('audit-consent') && html.includes('data-consent=') &&
+          !html.includes('contact-metrics') && /tel:|wa[.]me/.test(html)) {
+        html = html.replace('</body>', '<script defer src="' + metrics + '"></script></body>');
+      }
+      for (const src of [metrics, inbound]) html = html.replaceAll(src+'"',src+version+'"');
+      if (html !== original) await fs.writeFile(file, html);
+    }
+  }
+  await walk(root);
+}
 
 const context = process.env.CONTEXT || 'production';
 if (!['deploy-preview', 'branch-deploy'].includes(context)) {
