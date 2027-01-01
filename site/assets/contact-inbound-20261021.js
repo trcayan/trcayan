@@ -33,6 +33,9 @@
   try{const response=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:p.toString(),signal:controller.signal,credentials:'same-origin'});if(!response.ok)throw Error('submission');acceptedKey=key;ok=true;status.textContent='Talebiniz alındı. YAPIGÜÇ, paylaştığınız telefon numarası üzerinden dönüş yapabilir. Bu bir fiyat teklifi veya randevu onayı değildir. Başvuru numaranız: '+reference}
   catch{status.textContent='Gönderim doğrulanamadı. Bilgileriniz bu sayfada duruyor. Tekrar göndermeden önce 0540 516 36 36 veya info@yapiguc.net üzerinden bizimle iletişime geçebilirsiniz.'}
   finally{clearTimeout(timer);busy=false;for(const [e,disabled] of controls)e.disabled=disabled;}
+  if(ok && !p.get('website')){
+   document.dispatchEvent(new CustomEvent('yapiguc:lead-accepted',{detail:quote?'guide':'offer'}));
+  }
   if(ok&&quote)printQuote();
  }
  form.addEventListener('input',event=>{event.target.setCustomValidity?.('');if(!busy)status.textContent=''});
