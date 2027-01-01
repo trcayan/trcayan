@@ -1,0 +1,42 @@
+[
+ {
+  "url": "/hizmetler",
+  "title": "Yapı Güçlendirme ve Deprem Mühendisliği Hizmetleri",
+  "description": "YAPIGÜÇ hizmetleri: yapısal, betonarme, karbon fiber ve çelik güçlendirme; performans analizi ve rapor süreçleri. İhtiyacınıza uygun sayfayı seçin."
+ },
+ {
+  "url": "/yapi-guclendirme",
+  "title": "Bina Güçlendirme ve Yapısal Güçlendirme",
+  "description": "Yapısal güçlendirme ne zaman gerekir, yöntem nasıl seçilir? İncelemeden projeye ve saha uygulamasına bina güçlendirme kapsamı, sınırları ve hazırlığı."
+ },
+ {
+  "url": "/betonarme-guclendirme",
+  "title": "Betonarme Yapı Güçlendirme",
+  "description": "Betonarme yapı güçlendirmede mantolama, kesit büyütme ve perde ekleme nasıl ayrılır? Uygun durumlar, sınırlar ve proje için hazırlanacak bilgiler."
+ },
+ {
+  "url": "/kolon-guclendirme",
+  "title": "Karbon Fiber (CFRP) Güçlendirme",
+  "description": "Karbon fiber (CFRP) güçlendirme hangi elemanlarda uygundur, sınırları nelerdir? Yüzey hazırlığı, tam sargı, saha kontrolleri ve proje için hazırlık."
+ },
+ {
+  "url": "/celik-guclendirme",
+  "title": "Çelik Güçlendirme",
+  "description": "Betonarme binada çelik çapraz ve kolon sargısı ile mevcut çelik yapılarda birleşim takviyesi. Uygun durumlar, sınırlar, korozyon ve yangın koruması."
+ },
+ {
+  "url": "/riskli-yapi-tespiti",
+  "title": "Riskli Yapı Tespiti: Resmî Süreç ve Ön Değerlendirme",
+  "description": "Riskli yapı tespitini kim yapar, hangi belgeler gerekir, itiraz süresi nedir? 6306 kapsamındaki resmî tespit ile mühendislik ön değerlendirmesinin farkı."
+ },
+ {
+  "url": "/deprem-performans-analizi",
+  "title": "Yapı Performans Analizi",
+  "description": "Yapı performans analizi nasıl yapılır, hangi veriler toplanır, sonuç nasıl okunur? TBDY 2018’e göre mevcut binaların deprem performansı için hizmet kapsamı."
+ },
+ {
+  "url": "/depreme-dayaniklilik-raporu",
+  "title": "Depreme Dayanıklılık Raporu",
+  "description": "Depreme dayanıklılık raporu hangi durumda istenir, kim düzenler, içinde ne olmalı? İşyeri ruhsatı ve özel okul başvuruları için resmî kaynaklı açıklama."
+ }
+]

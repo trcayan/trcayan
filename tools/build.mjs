@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { prepareReading } from './prepare-reading.mjs';
+import { prepareNavigation } from './prepare-navigation.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = path.join(root, 'site');
@@ -11,6 +12,7 @@ await fs.access(path.join(source, 'index.html'));
 await fs.rm(output, { recursive: true, force: true });
 await fs.cp(source, output, { recursive: true });
 await prepareReading(output);
+await prepareNavigation(output);
 
 const context = process.env.CONTEXT || 'production';
 if (!['deploy-preview', 'branch-deploy'].includes(context)) {

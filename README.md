@@ -183,3 +183,23 @@ yayımlanmış dosyada bulunmuyordu. `/teklif-al` içindeki mevcut
 alanı için honeypot tanımı geri eklendi. İşveren rehberindeki AJAX akışı da aynı
 form adına ve kayıtlı ortak alanlara gönderir; yeni form adı oluşturulmaz.
 Bildirim ayarları ve mevcut kayıtlar korunur.
+
+
+## Arama niyeti birleştirme · 29 Aralık 2026
+
+Aynı aramayı hedefleyen sayfalar tek rehberde toplandı; eski adresler 301 ile
+yönlenir, kaynak dosyaları arşivde kalır:
+
+- Bina güçlendirme fiyatları: `/blog/guclendirme-fiyatlari-2026` (5 eski adres)
+- Kolon güçlendirme: `/blog/kolon-guclendirme` (1 eski adres)
+- Kolon güçlendirme fiyatları: `/blog/kolon-guclendirme-maliyeti-2026` (2 eski adres)
+- Kolon mantolama: `/blog/kolon-mantolama-nedir-nasil-yapilir` (1 eski adres)
+
+Yönlenen adresler site haritalarından ve blog arama dizininden çıkarıldı, iç
+bağlantılar doğrudan hedefe verildi. `tools/check_seo.py` artık yönlendirme
+zincirini, haritada veya iç bağlantıda kalan yönlenmiş adresi hata sayar.
+
+`/blog/guclendirme-fiyatlari-2026` sayfasındaki kaynaksız TL aralıkları kaldırıldı.
+Yerine Çevre, Şehircilik ve İklim Değişikliği Bakanlığının Aralık 2026 birim fiyat
+listesinden altı kalem, poz numarası ve kaynak bağlantısıyla verildi. Liste yıl
+içinde yenilendiği için tutarlar güncellenirken yeni listeden tekrar okunmalıdır.
